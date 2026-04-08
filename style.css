@@ -1,0 +1,780 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;400;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+#main {
+    background-color: black;
+    width: 100vw;
+}
+
+#first-section {
+    background-image: url("images/bg.jpg");
+    height: 100vh;
+    min-height: 500px;
+}
+
+#overlay {
+    background: rgba(0, 0, 0, 0.6);
+    height: 100vh;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#first-section #nav {
+    height: 5.75rem;
+    width: 75vw;
+    margin: 0 auto;
+    padding: 0rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#nav .logo {
+    height: 40px;
+    width: 150px;
+    color: #fff;
+}
+
+#nav .nav-buttons {
+    display: flex;
+}
+
+.nav-buttons .language-select-button {
+    border: 1px solid rgba(255, 255, 255, 0.36);
+    padding: 3px 11px;
+    margin-right: 1.4rem;
+    border-radius: 5px;
+}
+
+.language-select-button i {
+    font-size: 16px;
+    color: #fff;
+}
+
+.language-select-button .language-select {
+    border: none;
+    background: none;
+    padding: 0;
+    margin: 0;
+    outline: none;
+    font-size: 16px;
+    color: #fff;
+}
+
+.nav-buttons .sign-in-button {
+    background-color: #e50914;
+    border: none;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#overlay .first-section-containt {
+    color: white;
+    height: 65vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    font-family: 'Martel Sans', sans-serif;
+}
+
+.first-section-containt h1 {
+    font-size: 3rem;
+    text-align: center;
+}
+
+.first-section-containt p {
+    font-size: 1.5rem;
+    line-height: 4.5rem;
+}
+
+.first-section-containt h3 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 2rem;
+    text-align: center;
+}
+
+.email-input-div {
+    margin-top: 1rem;
+    display: flex;
+}
+
+.email-input-div input {
+    border: 1px solid rgba(255, 255, 255, 0.36);
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 0px 16px 0px 16px;
+    width: 22.75rem;
+    height: 3.4rem;
+    border-radius: 5px;
+    /* color: white; */
+}
+
+.email-input-div input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.email-input-div button {
+    border: none;
+    background-color: rgb(229, 9, 24);
+    color: white;
+    width: 13rem;
+    height: 3.5rem;
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-left: 0.5rem;
+    border-radius: 5px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.horizontal-bar {
+    height: 0.5rem;
+    width: 100vw;
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+#second-section,
+#third-section,
+#fourth-section,
+#five-section {
+    padding: 4rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+}
+
+/*  desining of other demo containrs */
+
+.demo-containers {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80vw;
+}
+
+.demo-containers-text {
+    width: 38vw;
+    margin-right: 1rem;
+    position: relative;
+    z-index: 11;
+}
+
+.demo-containers-text h2 {
+    font-size: 3rem;
+}
+
+.demo-containers-text p {
+    font-size: 1.3rem;
+}
+
+.demo-containers-img {
+    position: relative;
+    width: 40vw;
+}
+
+.demo-containers-img img {
+    width: 31.75rem;
+    height: 23.8rem;
+    position: relative;
+    z-index: 10;
+}
+
+.demo-containers-img video {
+    position: absolute;
+    left: 67px;
+    height: 464px;
+    width: 368px;
+    top: -47px;
+}
+
+/*  desing of third and fourth container's image and video */
+
+.dowlode-show-div {
+    width: 270px;
+    height: 100px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 10px;
+    position: absolute;
+    z-index: 11;
+    bottom: 26px;
+    left: 118px;
+    background-color: black;
+}
+
+.dowlode-show-div img {
+    width: 57px;
+    height: 80px;
+}
+
+.dowlode-show-div .dowload-text span {
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.dowlode-show-div .dowload-text p {
+    font-size: 0.85rem;
+    color: blue;
+}
+
+.dowlode-show-div i {
+    margin-right: 10px;
+}
+
+.fourth-demo-co-img .container-four-video {
+    height: 182px;
+    left: 64px;
+    top: 43px;
+}
+
+
+/* ****** styling six-section ******* */
+
+.question-container-six {
+    color: white;
+    margin: 0px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 0;
+}
+
+.question-container-six h2 {
+    font-size: 2.8rem;
+}
+
+.question-list {
+    margin: 1rem 0rem;
+}
+
+.question-list .question {
+    background-color: rgb(45, 45, 45);
+    width: 70vw;
+    height: 5.1rem;
+    padding: 0px 24px;
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0.5rem 0;
+    cursor: pointer;
+}
+
+.question-list .question i {
+    font-size: 2.4rem;
+    font-weight: 100;
+}
+
+.question-container-six .email-section {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.question-container-six .email-section p {
+    font-size: 1.2rem;
+}
+
+#seven-section {
+    padding: 2rem 0rem;
+}
+
+#footer {
+    color: rgba(255, 255, 255, 0.8);
+    padding: 0 2rem;
+    margin: 2rem auto;
+    display: flex;
+    flex-direction: column;
+    width: 80vw;
+    font-size: 0.87rem;
+}
+
+#footer p a {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.footer-list-options ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 2rem 0rem;
+}
+
+.footer-list-options ul li {
+    width: 16rem;
+    line-height: 2.5rem;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+#footer .footer-language {
+    padding: 3px 11px;
+    margin-right: 1.4rem;
+    border-radius: 5px;
+    width: 104px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+
+/* ****** Adding Hover Effects on the differents components ****** */
+
+.nav-buttons .sign-in-button:hover {
+    background-color: #e50914d3;
+}
+
+.question-list .question:hover {
+    background-color: rgb(70, 69, 69);
+}
+
+/* ******* Making website Responsive for all Devices ******* */
+
+@media screen and (max-width: 1190px) {
+    .demo-containers {
+        width: 90vw;
+    }
+
+    .demo-containers-text {
+        color: #e50914;
+    }
+
+    .demo-containers-img {
+        width: auto;
+    }
+
+}
+
+@media screen and (max-width: 1068px) {
+    .demo-containers {
+        width: 95vw;
+    }
+
+    .demo-containers-text {
+        color: #23e509;
+    }
+
+    .demo-containers-text {
+        width: 40vw;
+    }
+}
+
+@media screen and (max-width: 1015px) {
+
+    #first-section #nav {
+        width: 90vw;
+        padding: 0 1rem 0 2rem;
+    }
+
+    #overlay .first-section-containt {
+        margin: 0 1.5rem 0rem 1.5rem;
+        height: 70vw;
+    }
+
+    .demo-containers-img>img {
+        width: 470px;
+        height: 351px;
+    }
+
+    .demo-containers-text {
+        color: #ec8ad4;
+    }
+
+    .demo-containers-text {
+        width: 43vw;
+    }
+
+    .dowlode-show-div {
+        width: 360px;
+        height: 88px;
+        left: 50px;
+        bottom: 44px;
+        justify-content: space-between;
+    }
+
+    .dowlode-show-div img {
+        width: 51px;
+        height: 72px;
+        margin-left: 1rem;
+    }
+
+    .dowlode-show-div .dowload-text {
+        position: relative;
+        left: -33px;
+    }
+
+    .dowlode-show-div .dowload-text span {
+        font-size: 1rem;
+    }
+
+    .dowlode-show-div .dowload-text p {
+        font-size: 0.9rem;
+    }
+
+    .dowlode-show-div i {
+        font-size: 1.3rem;
+        margin-right: 1.5rem;
+    }
+
+    #footer {
+        padding-right: 0;
+        width: 87vw;
+    }
+
+    .footer-list-options ul li {
+        width: 14rem;
+    }
+}
+
+@media screen and (max-width: 936px) {
+
+    .demo-containers {
+        flex-direction: column;
+    }
+
+    .demo-containers-text {
+        width: auto;
+        text-align: center;
+    }
+
+    .demo-containers-img {
+        width: auto;
+        overflow: hidden;
+    }
+
+    .demo-containers-img>img {
+        width: 620px;
+        height: 470px;
+    }
+
+    .demo-containers-img video {
+        width: 454px;
+        height: 470px;
+        left: 83px;
+        top: -15px;
+    }
+
+    #third-section .demo-containers,
+    #five-section .demo-containers {
+        flex-direction: column-reverse;
+    }
+
+    #nav .logo {
+        height: 26px;
+        width: 90px;
+    }
+
+    .first-section-containt h1 {
+        font-size: 2rem;
+    }
+
+    .first-section-containt p {
+        font-size: 18px;
+    }
+
+    .first-section-containt h3 {
+        font-size: 18px;
+    }
+
+    .demo-containers-text h2 {
+        font-size: 2rem;
+    }
+
+    .demo-containers-text p {
+        font-size: 1.12rem;
+    }
+
+
+    .fourth-demo-co-img .container-four-video {
+        height: 230px;
+        left: 80px;
+        top: 55px;
+    }
+
+    .dowlode-show-div {
+        left: 125px;
+    }
+
+    .question-container-six h2 {
+        font-size: 2rem;
+    }
+
+    .question-list .question {
+        font-size: 18px;
+        width: 85vw;
+        height: 72px;
+    }
+
+    .question-list .question i {
+        font-size: 1.7rem;
+        font-weight: 100;
+    }
+
+    .email-section>p {
+        margin: 0 1rem;
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .email-input-div input {
+        width: 21rem;
+    }
+
+}
+
+@media screen and (max-width: 625px) {
+
+    .email-input-div {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .email-input-div input {
+        width: 480px;
+        height: 48px;
+    }
+
+    .email-input-div button {
+        width: 150px;
+        height: 48px;
+        font-size: 1.18rem;
+        font-weight: 500;
+        margin-top: 0.9rem;
+        margin-left: 0px;
+    }
+
+    .email-input-div button span {
+        font-size: 1.9rem;
+        text-align: center;
+        position: relative;
+        top: 4px;
+    }
+
+    .demo-containers-img>img {
+        width: 500px;
+        height: 360px;
+    }
+
+    .demo-containers-img video {
+        width: 360px;
+        height: 380px;
+        left: 70px;
+        top: -22px;
+    }
+
+    .fourth-demo-co-img .container-four-video {
+        height: 245px;
+        left: 90px;
+        top: 7px;
+        width: 310px;
+    }
+
+    .dowlode-show-div {
+        left: 68px;
+    }
+
+}
+
+@media screen and (max-width: 560px) {
+
+    #first-section {
+        height: 100vh;
+    }
+
+    #overlay {
+        height: 100vh;
+    }
+
+    .email-input-div input {
+        width: 400px;
+        height: 47px;
+    }
+
+    .email-input-div button {
+        height: 46px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .email-input-div button span {
+        top: 2px;
+        margin-left: 3px;
+    }
+
+    .nav-buttons .language-select-button {
+        margin-right: 0.8rem;
+        padding: 2px 8px;
+    }
+
+    .language-select-button i {
+        font-size: 14px;
+    }
+
+    .language-select-button .language-select {
+        font-size: 15px;
+    }
+
+    .nav-buttons .sign-in-button {
+        padding: 5px 13px;
+    }
+
+    #overlay .first-section-containt {
+        padding-bottom: 1rem;
+        height: 70vh;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+
+    #first-section #nav {
+        padding: 0 .5rem 0 1rem;
+        margin: 0;
+    }
+
+    .nav-buttons .language-select-button {
+        padding: 0 2px;
+    }
+
+    .language-select-button i {
+        display: none;
+    }
+
+    .email-input-div input {
+        width: 310px;
+        height: 47px;
+        padding: 0 0 0 16px;
+    }
+
+    .demo-containers-img>img {
+        width: 370px;
+        height: 280px;
+    }
+
+    .demo-containers-img video {
+        width: 280px;
+        height: 310px;
+        left: 50px;
+        top: -25px;
+    }
+
+    .fourth-demo-co-img .container-four-video {
+        height: 350px;
+        left: 60px;
+        top: -90px;
+        width: 240px;
+    }
+
+    .dowlode-show-div {
+        left: 52px;
+        width: 260px;
+        height: 64px;
+    }
+
+    .dowlode-show-div img {
+        width: 40px;
+        height: 55px;
+        margin-left: 8px;
+    }
+
+    .dowlode-show-div .dowload-text span {
+        font-size: 14px;
+    }
+
+    .dowlode-show-div .dowload-text p {
+        font-size: 12px;
+    }
+
+    .dowlode-show-div i {
+        margin-right: 13px;
+        font-size: 20px;
+    }
+
+    .question-container-six h2 {
+        text-align: center;
+        margin: 0 8px;
+    }
+
+    .question-list .question {
+        height: 60px;
+
+    }
+}
+
+@media screen and (max-width: 370px) {
+
+    .email-input-div input {
+        width: 255px;
+        height: 45px;
+        padding: 0 0 0 12px;
+    }
+
+    .email-input-div button {
+        margin-top: 10px;
+    }
+
+    .first-section-containt p {
+        line-height: 18px;
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    .first-section-containt h3 {
+        line-height: 24px;
+        margin-top: 5px;
+    }
+
+    .demo-containers-img>img {
+        width: 305px;
+        height: 230px;
+    }
+
+    .demo-containers-img video {
+        left: 40px;
+        top: -28px;
+    }
+
+    .fourth-demo-co-img .container-four-video {
+        height: 370px;
+        top: -100px;
+        width: 190px;
+    }
+
+    .dowlode-show-div {
+        left: 20px;
+        bottom: 0px;
+        width: 255px;
+        height: 62px;
+    }
+
+    .question-list .question {
+        min-height: 60px;
+        margin-left: 10px;
+        margin-right: 10px;
+        padding: 0 10px;
+    }
+}
